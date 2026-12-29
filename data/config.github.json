@@ -2,33 +2,33 @@
   "ai": {
     "models": [
       {
-        "provider": "openai",
+        "provider": "anthropic",
         "model": "glm-5.3-flash",
-        "base_url": "https://open.bigmodel.cn/api/paas/v4",
+        "base_url": "https://open.bigmodel.cn/api/anthropic",
         "api_key_env": "ZHIPU_API_KEY"
       },
       {
-        "provider": "openai",
-        "model": "glm-4.7-flash",
-        "base_url": "https://open.bigmodel.cn/api/paas/v4",
+        "provider": "anthropic",
+        "model": "glm-5.3",
+        "base_url": "https://open.bigmodel.cn/api/anthropic",
         "api_key_env": "ZHIPU_API_KEY"
       }
     ],
     "temperature": 0.3,
     "max_tokens": 8192,
-    "throttle_sec": 0,
+    "throttle_sec": 1,
     "languages": [
       "zh"
     ],
-    "analysis_concurrency": 3,
-    "enrichment_concurrency": 2
+    "analysis_concurrency": 2,
+    "enrichment_concurrency": 1
   },
   "processing": {
     "profiles_dir": "profiles",
     "default_profile": "tech-news",
     "profile_settings": {
       "tech-news": {
-        "threshold": 7.0,
+        "threshold": 6.0,
         "topic_dedup": true
       }
     }
@@ -37,10 +37,20 @@
     "hackernews": {
       "enabled": false
     },
+    "google_news": {
+      "enabled": true,
+      "query": "AI OR 大模型 when:1d",
+      "language": "zh-CN",
+      "country": "CN",
+      "ceid": "CN:zh-Hans",
+      "max_results": 30,
+      "category": "ai-zh",
+      "profile": "tech-news"
+    },
     "rss": [
       {
-        "name": "Hacker News · AI (≥80 points)",
-        "url": "https://hnrss.org/newest?q=AI&points=80",
+        "name": "Hacker News · AI (≥50 points)",
+        "url": "https://hnrss.org/newest?q=AI&points=50",
         "enabled": true,
         "category": "ai-en",
         "profile": "tech-news"
@@ -48,13 +58,6 @@
       {
         "name": "量子位",
         "url": "https://www.qbitai.com/feed",
-        "enabled": true,
-        "category": "ai-zh",
-        "profile": "tech-news"
-      },
-      {
-        "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/feed",
         "enabled": true,
         "category": "ai-zh",
         "profile": "tech-news"
