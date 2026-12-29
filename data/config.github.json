@@ -37,22 +37,19 @@
     "hackernews": {
       "enabled": false
     },
-    "google_news": {
-      "enabled": true,
-      "query": "AI OR 大模型 when:1d",
-      "language": "zh-CN",
-      "country": "CN",
-      "ceid": "CN:zh-Hans",
-      "max_results": 30,
-      "category": "ai-zh",
-      "profile": "tech-news"
-    },
     "rss": [
       {
-        "name": "Hacker News · AI (≥50 points)",
-        "url": "https://hnrss.org/newest?q=AI&points=50",
+        "name": "Google News 中文 · AI/大模型 (24h)",
+        "url": "https://news.google.com/rss/search?q=AI+OR+%E5%A4%A7%E6%A8%A1%E5%9E%8B+when:1d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
         "enabled": true,
-        "category": "ai-en",
+        "category": "ai-zh",
+        "profile": "tech-news"
+      },
+      {
+        "name": "雷峰网",
+        "url": "https://www.leiphone.com/feed",
+        "enabled": true,
+        "category": "ai-zh",
         "profile": "tech-news"
       },
       {
@@ -60,6 +57,13 @@
         "url": "https://www.qbitai.com/feed",
         "enabled": true,
         "category": "ai-zh",
+        "profile": "tech-news"
+      },
+      {
+        "name": "Hacker News · AI (≥50 points)",
+        "url": "https://hnrss.org/newest?q=AI&points=50",
+        "enabled": true,
+        "category": "ai-en",
         "profile": "tech-news"
       }
     ],
