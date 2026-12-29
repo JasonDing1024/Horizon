@@ -1,0 +1,19 @@
+data/config.github.json
+  s_1ac97be754fb45::t_72794494f4ac85 3-16,19,21,23-24,38,42-43,45,49-50,52-53,56-57,59,61-63,65-66,68,71,77-100,102,107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "d2f0f0b1b9a3ee273eeaacdd17d7e89eddfcfe5a",
+  "prompts": {},
+  "sessions": {
+    "s_1ac97be754fb45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258b8-dbe0-7ed2-b5e1-be2b911c74db",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "JasonDing1024 <152352004+JasonDing1024@users.noreply.github.com>"
+    }
+  }
+}
