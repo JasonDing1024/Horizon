@@ -2,9 +2,11 @@ name: Daily Horizon Summary
 
 on:
   schedule:
-    # GitHub scheduled workflows use UTC. 23:00 UTC = 07:00 Asia/Shanghai.
-    # GitHub may delay scheduled runs by several minutes.
-    - cron: '0 23 * * *'
+    # GitHub scheduled workflows use UTC and are often delayed at peak times
+    # (observed: 23:00Z cron actually ran at 03:21Z). 16:30 UTC = 00:30
+    # Asia/Shanghai, off the top of the hour, leaving a ~6h delay budget
+    # so the digest is ready before the Beijing morning.
+    - cron: '30 16 * * *'
   workflow_dispatch:      # Allow manual trigger
 
 jobs:
