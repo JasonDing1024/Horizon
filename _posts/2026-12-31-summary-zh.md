@@ -6,109 +6,110 @@ lang: "zh"
 ---
 
 {% raw %}
-> 从 127 条内容中筛选出 4 条重要资讯。
+> 从 118 条内容中筛选出 4 条重要资讯。
 
 ---
 
 **科技新闻**
-1. [Cursor 开源插件规范与官方插件，单日获 2,574 星](#item-tech-news-1) ⭐️ 8.0/10
-2. [《纽约时报》:SpaceX 工程师被指秘密用 Anthropic 模型训练 Grok](#item-tech-news-2) ⭐️ 7.0/10
-3. [安娜的档案（Anna's Archive）下线：AI 训练数据交易指控引发版权反制](#item-tech-news-3) ⭐️ 6.0/10
-4. [《没人要求的 AI 未来》一文引发 Hacker News 讨论](#item-tech-news-4) ⭐️ 6.0/10
+1. [agent-sprite-forge 走红 GitHub：自然语言生成 2D 游戏素材与浏览器可玩游戏](#item-tech-news-1) ⭐️ 7.0/10
+2. [调查称斯里兰卡“学院”持续培训数百人向英国投放 AI 仇恨内容](#item-tech-news-2) ⭐️ 6.0/10
+3. [加州立法要求 AI 图像生成工具添加来源标签](#item-tech-news-3) ⭐️ 6.0/10
+4. [《黑神话：悟空》制作人“后 AI 时代”言论引发讨论](#item-tech-news-4) ⭐️ 6.0/10
 
 ---
 
 ## 科技新闻
 
 <a id="item-tech-news-1"></a>
-### [Cursor 开源插件规范与官方插件，单日获 2,574 星](https://github.com/cursor/plugins) ⭐️ 8.0/10
+### [agent-sprite-forge 走红 GitHub：自然语言生成 2D 游戏素材与浏览器可玩游戏](https://github.com/0x0funky/agent-sprite-forge) ⭐️ 7.0/10
 
-AI 代码编辑器 Cursor 在 GitHub 上发布了插件规范及一批官方插件\(cursor/plugins 仓库，以 TypeScript 编写\)，为该编辑器提供官方扩展机制。仓库上线后迅速登上 GitHub 日榜趋势：累计 32,620 颗星，单日新增 2,574 颗。目前公开信息主要来自仓库简介，规范的技术深度与长期行业影响尚难以全面评估。
+Python 开源仓库 agent-sprite-forge 正在 GitHub 趋势榜快速走红，总星标达 15,882 个，单日新增 1,251 个。该项目提供一组面向 AI 编程代理的技能（skills），可将自然语言请求转换为 2D 游戏美术素材——角色、动作、地图——并且按仓库描述，现在已能生成可在浏览器中直接游玩的完整游戏。需要说明的是，目前公开信息主要来自仓库描述与趋势数据，尚无架构细节、基准测试或独立实测结果，"整款可玩游戏"应视为项目方自述的能力而非经过验证的成品。
 
-github · cursor · 12月31日 00:05
+github · 0x0funky · 12月31日 22:03
 
-**「背景」** Cursor 是一款从代码补全工具起步的 AI 代码编辑器。按照此次公开的规范，每个插件是仓库根目录下的独立目录，带有各自的 .cursor-plugin/plugin.json 清单文件；官方插件覆盖常用开发工具、框架和 SaaS 产品。第三方报道称，首批插件可让 Cursor 的代理读取 Gmail 邮件、日历并更新 Salesforce 等办公业务工具。
+**「背景」** 这类"技能"是可安装到 AI 编程代理中的能力扩展包，让通用代理获得特定领域的生成能力；2026 年 12 月 6 日的一个第三方技能目录显示，该项目已在 5 个上架条目中累计约 1,688 次安装，可从提示词生成可直接用于游戏的精灵图、地图与动画帧。同一 GitHub 账号 0x0funky 之下还有姊妹项目 agent-game-forge，定位为本地优先的桌面 IDE：用户自选代理（Codex CLI 或 Claude Code）和图像生成服务（自带 API key），由代理搭建含视差背景、物理、危险物、拾取物等要素的完整 2D 游戏，再用可视化编辑器修正生成结果。
 
-**「影响」** 此前有报道指出，部分开发者因 Cursor 与 VS Code 的集成及扩展生态存在兼容性差距、流程被打断而取消订阅。官方插件规范为这一已知痛点提供了官方层面的扩展机制；对考虑从 VS Code 迁移的团队而言，切换前应核对所需扩展在 Cursor 插件生态中的覆盖情况。
+**「影响」** 对缺乏美术能力的独立开发者和游戏爱好者而言，这降低了 2D 游戏资产与可玩原型的制作门槛：从文字描述即可得到角色、动作与地图，并快速产出可在浏览器试玩的原型以验证玩法。考虑采用者应注意，现有公开信息未包含生成质量基准或素材授权细节，在正式用于发布项目前需自行验证产出质量与适用范围。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://github.com/cursor/plugins?trk=public_post_comment-text">GitHub - cursor / plugins : Cursor plugin specification and official ...</a></li>
-<li><a href="https://metallab.ai/en/2026/8/cursor-plugins-cursor-plugin-specification-and-official-plugins">Cursor releases 31 official plugins linking Gmail, … — METAL</a></li>
-<li><a href="https://www.linkedin.com/pulse/why-developers-canceling-cursor-subscriptions-anshuman-jha-lbgac">Why Developers Are Canceling Cursor Subscriptions</a></li>
+<li><a href="https://github.com/0x0funky/agent-game-forge">GitHub - 0x0funky/agent-game-forge: The local-first, bring ...</a></li>
+<li><a href="https://www.corpusiq.io/docs/hermes/skills/catalog/agent-sprite-forge-setup">Agent Sprite Forge - 2D Game Art Generation Setup</a></li>
 
 </ul>
 </details>
 
-**标签**: `#ai-coding-tools`, `#developer-tools`, `#plugin-system`, `#extensibility`, `#open-source`
+**标签**: `#AI agents`, `#generative AI`, `#game development`, `#open source`, `#Python`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [《纽约时报》:SpaceX 工程师被指秘密用 Anthropic 模型训练 Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) ⭐️ 7.0/10
+### [调查称斯里兰卡“学院”持续培训数百人向英国投放 AI 仇恨内容](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite) ⭐️ 6.0/10
 
-《纽约时报》于 2026 年 12 月 30 日报道,SpaceX 的工程师曾秘密使用 Anthropic 的人工智能模型来协助训练 Grok 聊天机器人。该报道在 Hacker News 上引发激烈争论\(411 分、354 条评论\),并被解读为马斯克旗下公司与 AI 供应商之间围绕训练规范的一次潜在纠纷。需要说明的是,当前所获材料中不包含报道正文,上述指控属于基于匿名信源的新闻报道,其具体细节尚未得到当事公司证实,也无法从现有材料完整核实。
+《泰米尔卫报》（Tamil Guardian）于 2026 年 12 月 31 日发表调查报道，称斯里兰卡一家“学院”正在培训数百名学员批量制作 AI 生成的种族主义内容并投放英国社交平台，且据该媒体描述，这一行动在此前被曝光后仍在继续。报道将其定性为有组织的生成式 AI 滥用，但“数百人”的规模与运作细节目前主要来自该媒体自身的调查，尚无独立核实。该报道在 Hacker News 上引发大量讨论，获得 478 点和 488 条评论。
 
-rss · Hacker News · AI \(≥50 points\) · 12月30日 18:09
+rss · Hacker News · AI \(≥50 points\) · 12月31日 09:16
 
-**「背景」** Grok 是马斯克旗下 xAI 公司开发的聊天机器人,而 Anthropic 是其直接竞争对手、Claude 系列模型的开发商,因此报道所描述的情形相当于马斯克商业版图内的公司在开发 Grok 时借助了竞争对手的模型。《纽约时报》的报道描述称,SpaceX 工程师“秘密”使用 Anthropic 的模型训练 Grok,Anthropic 察觉后相关访问被切断;路透社转述称,是 SpaceX 在报道刊出前切断了员工的访问权限。《福布斯》则指出,这些指控均来自匿名信源。此外,报道将训练工作归于 SpaceX 名下,而 Grok 通常被视为 xAI 的产品,两家公司之间的具体分工无法从现有材料中厘清。
-
-**「影响」** 对依赖第三方模型 API 的开发团队而言,这一报道指出了一个具体的合规风险:模型供应商能够察觉将其输出用于训练竞争产品的行为,并据此终止访问权限。若指控最终被证实,涉事各方之间可能出现围绕服务条款与许可授权的争议。但在匿名信源得到进一步证实或当事公司公开回应之前,这些后果只能视为潜在影响,而非已经发生的事实。
+**「背景」** 发布该调查的《泰米尔卫报》是一份聚焦斯里兰卡泰米尔人议题的媒体；据维基百科条目记载，2000 年曾有一名斯里兰卡记者指其为猛虎解放组织（LTTE）的新闻阵线。IBTimes UK 也刊发过针对这一斯里兰卡网络的报道，将其描述为围绕 Geeth Sooriyapura 运作的内容网络，通过面向英国的反移民虚假信息在 Facebook 上变现，并制作过病毒式传播的伊斯兰恐惧症视频。在 Hacker News 的讨论中，则有读者提出另一种解读：故事的核心可能并非大规模协同投放，而是一名自称靠仇恨垃圾内容获利的网红在出售教学课程，真正的受害者或许是付费报名的斯里兰卡学员。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html">How Elon Musk Copied Anthropic’s A.I. and Got Caught</a></li>
-<li><a href="https://money.usnews.com/investing/news/articles/2026-12-30/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports">SpaceX Covertly Used Anthropic AI to Train Grok, New York ...</a></li>
-<li><a href="https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/">SpaceX Engineers Caught Secretly Training Grok On Anthropic’s ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tamil_Guardian">Tamil Guardian - Wikipedia</a></li>
+<li><a href="https://news.ycombinator.com/item?id=51130327">Sri Lankan &#x27; academy &#x27; trains hundreds to flood Britain ... | Hacker News</a></li>
+<li><a href="https://www.ibtimes.co.uk/rise-ai-generated-hate-inside-sri-lankan-network-profiting-uk-anti-immigrant-content-1758626">The Rise of AI - Generated Hate : Inside the Sri Lankan ... | IBTimes UK</a></li>
 
 </ul>
 </details>
 
-**标签**: `#artificial-intelligence`, `#ai-training-data`, `#anthropic`, `#grok`, `#ai-industry`
+**标签**: `#AI misuse`, `#generative AI`, `#disinformation`, `#content moderation`, `#synthetic media`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [安娜的档案（Anna's Archive）下线：AI 训练数据交易指控引发版权反制](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZdlJNMWZDMlZIWFcxNVRTMmRtZlR3QlllNXVPLVlTbkdINUtGT2JHUGp6RkxsRmxBQnJ0eV80UTF6RHk1OG9sM0NuT3dFd242X0V3ZA?oc=5) ⭐️ 6.0/10
+### [加州立法要求 AI 图像生成工具添加来源标签](https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging) ⭐️ 6.0/10
 
-据虎嗅网报道，被称为全球最大影子图书馆的安娜的档案（Anna's Archive）已经下线，报道将其归因于该站被指深度参与 AI 训练数据交易，并由此引发版权方的反制行动。目前所供素材仅为标题级信息：执行反制的主体、行动方式、下线是否永久以及数据交易指控的具体证据，均未在报道中得到说明，需以后续消息为准。
+据 Reclaim The Net 报道，加州立法要求 AI 图像生成工具为生成的图像嵌入来源标签，该媒体将其表述为不落实打标签功能的工具——包括免费工具——将在加州被禁。需要注意的是，该媒体属倡导型立场，标题措辞带有明显的批评倾向，报道对法案的具体条款、适用范围和执法方式着墨有限。该话题在 Hacker News 上获得 183 点和 96 条评论的关注，但本次材料中没有可用的评论内容。
 
-rss · Google News 中文 · AI/大模型 \(24h\) · 12月30日 15:12
+rss · Hacker News · AI \(≥50 points\) · 12月31日 08:00
 
-**「背景」** 影子图书馆泛指未经版权方授权、集中提供书籍和学术论文免费下载的在线站点，安娜的档案被本次报道称为其中规模最大的一个。由于这类站点积累了海量可全文获取的文本，在生成式 AI 兴起后常被视为低成本预训练语料的现成来源，这也是数据交易指控能够牵动版权方并引发反制的背景。
+**「立法背景」** 报道所指的内容来源标注要求与加州此前推进的 AI 透明法案方向一致：该法案最初以 SB 942 提出、后经 AB 853 修订，确立了要求生成式 AI 提供商对 AI 生成内容进行标注、添加水印并提供检测工具的框架。立法过程中，OpenAI 曾公开支持加州要求企业对 AI 生成内容（包括水印）进行标识的法案，其政策负责人 Jason Kwon 表示，此类来源要求有助于人们避免将逼真的 AI 图像与人类创作的内容混淆。
 
-**「影响」** 据 12 月 17 日的多篇报道，安娜的档案运营方称一次明显的执法行动使其失去了对服务器和数据的访问权限，服务可能就此永久关闭，退款安排尚不确定，用户不应预期其近期恢复。OfficeChai 的报道还提到，一份于 1 月提交的修订起诉书声称，NVIDIA 数据策略团队的一名成员曾就将其藏书纳入 LLM 预训练数据与该站接洽，而安娜的档案当时警告这些书籍系盗版，并要求对方提供管理层已批准的证明。对依赖该站获取文献的研究者和开发者而言，这一数据来源已实质不可用，需改用其他渠道；同时该案显示，版权反制已开始直接针对 AI 企业的训练数据采购环节。
+**「合规影响」** 对提供 AI 图像生成能力的开发方、平台和设备制造商而言，加州 AI 透明法案（SB 942）已于 2026 年 8 月 2 日生效，最高罚则为 5000 美元，义务同时覆盖开发者、平台和设备制造商三类主体；按报道的说法，免费工具也不例外。由于联邦层面立法仍在早期阶段、加州等州已率先实施全面的披露规则，相关团队需要核查自身产品的生成输出是否符合来源标注要求，并跟进后续的关键合规截止日期。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.techtimes.co.uk/annas-archive-offline-server-access-shutdown-1811228">&#x27;End of Anna&#x27;s Archive&#x27;: Internet&#x27;s Shadow Library Loses ...</a></li>
-<li><a href="https://gizmodo.com/annas-archive-which-fed-the-ai-behemoth-is-now-being-devoured-2000853771">Anna&#x27;s Archive May Be Shutting Down for Good - Gizmodo</a></li>
-<li><a href="https://officechai.com/ai/annas-archive-the-shadow-library-that-fed-the-ai-training-boom-says-its-shutting-down-for-good/">Anna&#x27;s Archive, The Shadow Library That Fed The AI Training ...</a></li>
+<li><a href="https://seers.ai/blogs/californias-ai-transparency-act/">California &#x27;s AI Transparency Act: SB 942 &amp; AB 853 Guide</a></li>
+<li><a href="https://www.siliconrepublic.com/machines/openai-california-bill-ab-3211-ai-content-watermarking">OpenAI supports California bill requiring AI watermarking</a></li>
+<li><a href="https://www.morganlewis.com/pubs/2026/08/new-california-ai-disclosure-rules-become-operative">New California AI Disclosure Rules Become Operative</a></li>
+<li><a href="https://natlawreview.com/article/californias-ongoing-ai-regulation-key-deadlines-arriving-2026-and-beyond">Key Deadlines Under the California AI Transparency Act</a></li>
+<li><a href="https://aicomplianceatlas.com/law/california-sb-942">California AI Transparency Act (SB 942): Effective Aug. 2 ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI training data`, `#copyright enforcement`, `#shadow libraries`, `#data licensing`, `#AI industry news`
+**标签**: `#AI regulation`, `#generative AI`, `#content provenance`, `#California legislation`, `#policy`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [《没人要求的 AI 未来》一文引发 Hacker News 讨论](https://www.natesilver.net/p/nobody-asked-for-this-ai-future) ⭐️ 6.0/10
+### [《黑神话：悟空》制作人“后 AI 时代”言论引发讨论](https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote) ⭐️ 6.0/10
 
-2026 年 12 月 30 日，一篇题为《Nobody asked for this AI future》\(没人要求的 AI 未来\)的评论文章发布于 natesilver.net,并被提交到 Hacker News,其核心论点是当前的 AI 发展方向是在缺乏广泛公众需求的情况下被推进的。该讨论收到 165 分和 150 条评论，显示读者对 AI 产业走向存在实质分歧。收录信息未附文章正文，文章的具体论据无法核实，署名也只能依据域名推断\(条目作者字段显示的是论坛用户名\)；这是一篇观点评论，而非技术发布、产品更新或经独立测量的结果。
+博客 fredgao.com 于 2026 年 12 月 30 日发布作者署名为 waingake 的评论文章《后 AI 时代最重要的问题》，将《黑神话：悟空》制作人的言论与“后 AI 时代”个人和社会生活的广泛讨论联系起来。这是一篇观点性评论，而非技术发布或产品公告；提供的材料未包含文章正文，其具体论点与深度无法核实。该文在 Hacker News 上获得 69 分和 76 条评论，形成了中等规模的讨论。
 
-rss · Hacker News · AI \(≥50 points\) · 12月30日 20:14
+rss · Hacker News · AI \(≥50 points\) · 12月30日 23:16
 
-**「背景」** 这一批评立场在当前的 AI 评论中并非孤立:公开检索显示，评论人 Marc Watkins 曾在其 Substack 上发表同名文章，指出对 AI 的理想化看法忽视了一个关键问题，在未充分考虑更广泛社会影响的情况下，部署能够逼真模仿人类对话并生成任意内容的系统所固有的风险。由于本次未提供 natesilver.net 文章的正文，该文与 Watkins 这篇同名文章之间的关系\(同一作者、客座发文或相互回应\)无法确认，相关署名与论据应以原文为准。
+**「背景」** 检索到的资料显示，《黑神话：悟空》开发商 Game Science 的创始人兼制作人冯骥（Feng Ji）于 2026 年 11 月 27 日在其微信公众号发表约 8000 字的中文文章《后 AI 时代最重要的问题》，fredgao 的这篇评论即是对该文的解读。据 fredgao 文章中的叙述，原文发布八小时内阅读量突破 10 万，获 3.2 万点赞与 7.4 万次转发；由于微信显示的计数上限为 10 万+，实际读者规模可能更高——这些传播数字来自文章转述，未经独立核实。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://marcwatkins.substack.com/p/nobody-asked-for-this-ai-future">Nobody Asked for This AI Future - by Marc Watkins</a></li>
+<li><a href="https://aiciety.net/feng-ji-black-myth-wukong-post-ai-era-essay-ai-dividend/">Black Myth : Wukong creator Feng Ji calls for an equal... - aiciety</a></li>
+<li><a href="https://sloptvnews.com/feng-ji-post-ai-essay-black-myth-wukong/">Black Myth : Wukong creator says AI turns minds into capital</a></li>
+<li><a href="https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote">Black Myth : Wukong ’s Creator Just Wrote a Viral AI Manifesto</a></li>
 
 </ul>
 </details>
 
-**标签**: `#artificial-intelligence`, `#ai-industry`, `#opinion-analysis`, `#technology-society`, `#hacker-news-discussion`
+**标签**: `#ai`, `#opinion-essay`, `#gaming-industry`, `#tech-society`, `#discussion`
 
 ---
 {% endraw %}
